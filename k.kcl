@@ -1,6 +1,6 @@
 package {
     name = "scene_ik"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1492 K 逆向运动学 (图形与媒体 / 三维内容)"
