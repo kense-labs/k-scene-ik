@@ -1,7 +1,7 @@
 namespace scene_ik;
 
 import std;
-import .internal.core;
+import .internal.scene_ik_core;
 
 struct IkChain {
     l1:           i64  = 10,
@@ -37,6 +37,6 @@ fn solve_chain(req: IkChain&) -> IkSolution {
     if !req.clamp_target && (req.target_dist < min_r || req.target_dist > max_r) {
         return IkSolution { ok: false, rc: 3, .. };
     }
-    let sd = core::clamp_reach(req.target_dist, min_r, max_r);
+    let sd = scene_ik_core::clamp_reach(req.target_dist, min_r, max_r);
     return IkSolution { ok: true, rc: 0, solved_dist: sd, fully_extended: sd == max_r };
 }

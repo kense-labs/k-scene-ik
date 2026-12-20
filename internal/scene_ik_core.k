@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_ik_core;
 
 import std;
 
