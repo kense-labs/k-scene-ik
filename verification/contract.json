@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 两段逆向运动学(2-Bone IK)可达性判定与关节伸缩求解器，校验骨骼正长度及目标距离三角不等式。",
+  "domain": "骨长(l1,l2)、目标距离与严格/夹紧模式共 24 组 IK 验证。",
+  "mutant": [
+    "    if !req.clamp_target && (req.target_dist < min_r || req.target_dist > max_r) {",
+    "    if !req.clamp_target && (req.target_dist < min_r || req.target_dist > max_r + 20) {"
+  ]
+}
