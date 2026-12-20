@@ -1,6 +1,6 @@
 # k-scene-ik
 
-K1492 · 逆向运动学 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1492 · 逆向运动学 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 两段逆向运动学(2-Bone IK)可达性判定与关节伸缩求解器，校验骨骼正长度及目标距离三角不等式。
 
@@ -11,7 +11,7 @@ K1492 · 逆向运动学 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_ik;`：
 
 ```sh
-k add kense-labs/k-scene-ik --version "^0.1.0"
+k add kense-labs/k-scene-ik --version "^0.1.1"
 k lock
 k audit
 ```
