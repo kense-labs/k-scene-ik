@@ -17,7 +17,7 @@ struct IkSolution {
     fully_extended: bool = false,
 }
 
-fn ik_diagnostic(rc: i64) -> const u8[:] {
+inline fn ik_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_bone_lengths"; }
     if rc == 2 { return "negative_target_distance"; }
@@ -25,7 +25,7 @@ fn ik_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn solve_chain(req: IkChain&) -> IkSolution {
+inline fn solve_chain(req: IkChain&) -> IkSolution {
     if req.l1 <= 0 || req.l2 <= 0 {
         return IkSolution { ok: false, rc: 1, .. };
     }
